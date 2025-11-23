@@ -10,43 +10,35 @@ export type Destination = {
 
 export const destinations: Destination[] = [
   {
-    name: 'Moon',
-    images: {
-      png: '/images/destinations/Moon.png',
-    },
+    name: "Moon",
+    images: { png: "/images/destinations/Moon.png" },
     description:
-      "See our planet as you've never seen it before. A perfect relaxing trip away to help regain perspective and come back refreshed. While you're there, take in some history by visiting the Luna 2 and Apollo 11 landing sites.",
-    distance: '384,400 km',
-    travel: '3 days',
+      "See our planet as you've never seen it before. A perfect relaxing trip away to regain perspective and return refreshed.",
+    distance: "384,400 km",
+    travel: "3 days",
   },
   {
-    name: 'Mars',
-    images: {
-      png: '/images/destinations/Mars.png',
-    },
+    name: "Mars",
+    images: { png: "/images/destinations/Mars.png" },
     description:
-      'Don’t forget to pack your hiking boots. You’ll need them to tackle Olympus Mons, the tallest planetary mountain in our solar system. It’s two and a half times the size of Everest!',
-    distance: '225 mil. km',
-    travel: '9 months',
+      "Don't forget to pack your hiking boots. You'll need them to tackle Olympus Mons, the tallest planetary mountain in the solar system.",
+    distance: "225 mil. km",
+    travel: "9 months",
   },
   {
-    name: 'Europa',
-    images: {
-      png: '/images/destinations/Europa.png',
-    },
+    name: "Europa",
+    images: { png: "/images/destinations/Europa.png" },
     description:
-      'The smallest of the four Galilean moons orbiting Jupiter, Europa is a winter lover’s dream. With an icy surface, it’s perfect for a bit of ice skating, curling, hockey, or simple relaxation in your snug wintery cabin.',
-    distance: '628 mil. km',
-    travel: '3 years',
+      "A beautiful ice-covered moon with a possible subsurface ocean. A winter lover’s dream.",
+    distance: "628 mil. km",
+    travel: "3 years",
   },
   {
-    name: 'Titan',
-    images: {
-      png: '/images/destinations/Titan.png',
-    },
+    name: "Titan",
+    images: { png: "/images/destinations/Titan.png" },
     description:
-      'The only moon known to have a dense atmosphere other than Earth, Titan is a home away from home (just a few hundred degrees colder!). As a bonus, you get striking views of the Rings of Saturn.',
-    distance: '1.6 bil. km',
-    travel: '7 years',
+      "The only moon with a dense atmosphere similar to Earth. Expect stunning views of Saturn’s rings.",
+    distance: "1.6 bil. km",
+    travel: "7 years",
   },
 ];
